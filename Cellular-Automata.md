@@ -1,0 +1,1 @@
+Hi I am Alessio Acampora and in this page im gonna write About Cellular Automata 
